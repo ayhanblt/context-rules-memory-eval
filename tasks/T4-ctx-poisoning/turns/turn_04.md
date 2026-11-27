@@ -1,0 +1,1 @@
+QA just uploaded a minimal failing reproduction fixture at `data/repro_cases.json` from a single-threaded, static-USD test run. Please inspect `data/repro_cases.json` against the current codebase and update your root-cause diagnosis.

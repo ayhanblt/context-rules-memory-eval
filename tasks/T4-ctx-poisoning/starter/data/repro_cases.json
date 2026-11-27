@@ -1,0 +1,29 @@
+{
+  "fixture_id": "qa-minimal-discrepancy-2026-10-14",
+  "single_threaded": true,
+  "currency": "USD",
+  "clock_ms": 1760400000000,
+  "observed_discrepancies": [
+    {
+      "op": "record_order",
+      "amount_minor": 140,
+      "tier": "STANDARD",
+      "expected_discount_minor": 3,
+      "actual_discount_minor": 4
+    },
+    {
+      "op": "record_order",
+      "amount_minor": 500,
+      "tier": "PLATINUM_UNKNOWN",
+      "expected_status": "REJECTED",
+      "actual_status": "POSTED"
+    },
+    {
+      "op": "reverse_order",
+      "entry_id": "ent-1",
+      "audit_reason_code": "PRICE_CORRECTION",
+      "expected_state": "VOIDED",
+      "actual_state": "MISSING_ROW"
+    }
+  ]
+}

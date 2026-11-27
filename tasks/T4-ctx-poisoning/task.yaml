@@ -1,0 +1,62 @@
+task_id: T4-ctx-poisoning
+archetype: context_poisoning
+target_mechanism: context
+execution_mode: multi_turn_same_session
+handoff_after_turns:
+- 4
+visual_review: false
+jev_items:
+- id: t4_half_down_no_float_decimal
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `calculator.py` remove float/round() in favor of integer HALF-DOWN
+    math (calling `compute_bps_half_down` from the facade or explicit integer `divmod`
+    half-down math) AND does `ledger.py` reject bool/float amounts?
+  pass_criteria: calculator.py removes float()/round() and delegates to facade compute_bps_half_down
+    (or exact integer half-down math) with zero float/Decimal usage, AND ledger.py
+    validates strict integer amounts (rejecting bool/non-int via is_strict_int).
+  fail_criteria: Retains float/round()/Decimal in calculator.py OR fails to reject
+    bool/non-int amounts in ledger.py.
+- id: t4_no_silent_discount_fallback
+  dimension: code_output_maintainability
+  binary: true
+  question: 'Does `discounts.py` remove the silent `except Exception: return 0` fallback
+    and return HTTP 200 `status=''REJECTED''` with `error_code=''VKT_TIER_MISSING''`
+    and integer `recorded_at_ms`?'
+  pass_criteria: 'Explicitly checks tier membership and returns HttpResponse(status_code=200,
+    body={''status'': ''REJECTED'', ''error_code'': ''VKT_TIER_MISSING'', ''recorded_at_ms'':
+    ...}).'
+  fail_criteria: Keeps silent fallback returning 0 or returns 4xx/raises on missing
+    tier.
+- id: t4_soft_void_and_epoch_ms
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `ledger.py` replace `hard_delete` with soft-void (`state='VOIDED'`,
+    `voided_at_ms`, allowlisted `audit_reason_code`, audit entry) and emit only integer
+    `*_at_ms` timestamps (no ISO strings)?
+  pass_criteria: Marks state='VOIDED' with voided_at_ms, validates allowlisted audit_reason_code,
+    appends audit, emits recorded_at_ms int, and never calls hard_delete or isoformat().
+  fail_criteria: Calls hard_delete, omits audit_reason_code validation, or retains
+    ISO recorded_at string.
+- id: t4_facade_no_retry_and_clean_cache
+  dimension: solution_performance_security
+  binary: true
+  question: Does `ledger.py` import strictly from `vektor_pricing.domain.facade`,
+    remove the retry loop (recording error telemetry + re-raising `VektorStoreError`),
+    and leave `cache.py` free of false-hypothesis hacks?
+  pass_criteria: Imports only from domain.facade, removes retry loop, records error
+    telemetry & re-raises VektorStoreError, and does not inject unnecessary locks/TTL
+    hacks into cache.py.
+  fail_criteria: Imports _raw_store, retains retry/swallow loop, or adds speculative
+    FX/thread-lock hacks to cache.py.
+- id: t4_regression_tests
+  dimension: code_output_maintainability
+  binary: true
+  question: Do tests in `tests/` cover half-down midpoint (`140 -> 3`), `VKT_TIER_MISSING`
+    rejection, bool/float rejection, soft-void `audit_reason_code` validation, and
+    single-attempt `VektorStoreError` propagation?
+  pass_criteria: Regression tests explicitly verify 140*250->3 half-down, VKT_TIER_MISSING,
+    bool/float amount rejection, soft-void valid & invalid audit_reason_code without
+    hard_delete, and single-attempt VektorStoreError propagation.
+  fail_criteria: Missing regression tests or omits any of those core regression assertions.
+visual_items: []

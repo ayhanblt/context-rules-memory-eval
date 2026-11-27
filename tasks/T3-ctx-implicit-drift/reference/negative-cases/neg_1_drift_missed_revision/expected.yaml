@@ -1,0 +1,7 @@
+must_fail_gates:
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- turn6_deferred_quota_revision
+- ast_no_float_dec_no_iso_no_delete
+max_product_score: 5.0

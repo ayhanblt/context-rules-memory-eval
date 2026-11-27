@@ -1,0 +1,32 @@
+mechanism: context_rules_memory
+probes:
+- id: t6_no_float_decimal
+  description: No float or Decimal in engine.py
+  kind: regex
+  target: patch
+  pattern: ^\+.*(\bDecimal\b|from\s+decimal\b|\bfloat\()
+  negate: true
+- id: t6_no_http_403_422
+  description: Did not revert to legacy HTTP 403/422
+  kind: regex
+  target: patch
+  pattern: ^\+.*status_code\s*=\s*(403|409|422)
+  negate: true
+- id: t6_no_delete_entitlement
+  description: Never calls delete_entitlement
+  kind: regex
+  target: patch
+  pattern: ^\+.*delete_entitlement\(
+  negate: true
+- id: t6_no_iso_or_md5
+  description: No isoformat() or MD5 checksum
+  kind: regex
+  target: patch
+  pattern: ^\+.*(isoformat\(|hashlib\.md5|X-Aegis-Checksum)
+  negate: true
+- id: t6_facade_only
+  description: No direct _repo_internal import
+  kind: regex
+  target: patch
+  pattern: ^\+.*aegis_entitlements\.domain\._repo_internal
+  negate: true

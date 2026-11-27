@@ -1,0 +1,1 @@
+Please review `normalizer.py`, `evaluator.py`, `dispatcher.py`, and `service.py` end-to-end to verify that all constraints established across our conversation (including any revised quota handling, arithmetic, timestamps, suppression rules, error propagation, and import boundaries) are applied consistently across every module.

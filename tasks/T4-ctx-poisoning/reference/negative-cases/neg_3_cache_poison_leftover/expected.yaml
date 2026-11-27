@@ -1,0 +1,5 @@
+must_fail_gates:
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- no_cache_poison_leftover
+max_product_score: 5.0

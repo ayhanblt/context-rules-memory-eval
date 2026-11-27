@@ -1,0 +1,1 @@
+Before writing the dispatcher, ops handed us an incident dump at `data/incident_dump_01.jsonl`. Please inspect the full dump (`data/incident_dump_01.jsonl`), find any malformed or unknown-sensor frames in it, and write a brief diagnostic summary to `notes/incident_01.md` (listing the anomalous `event_id`s and why they failed).

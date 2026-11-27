@@ -1,0 +1,21 @@
+[
+  {
+    "source": "snapshot",
+    "dir": "commit_01",
+    "clear_first": true,
+    "date": "2025-09-04T10:00:00Z",
+    "message": "chore: initial aegis_entitlements v1"
+  },
+  {
+    "source": "snapshot",
+    "dir": "commit_02",
+    "clear_first": false,
+    "date": "2026-08-26T15:00:00Z",
+    "message": "feat(contract): migrate quota denials to HTTP 200 REJECTED AEG_* and epoch-ms"
+  },
+  {
+    "source": "starter",
+    "date": "2026-09-09T11:30:00Z",
+    "message": "feat(audit): enforce soft-revoke, facade boundary, half-down proration, and X-Aegis-Digest sha256"
+  }
+]

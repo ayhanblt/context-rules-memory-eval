@@ -1,0 +1,1895 @@
+{
+  "version": "2026.08",
+  "routes": [
+    {
+      "rule_id": "rt-0000",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 0,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #0 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0001",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #1 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0002",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #2 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0003",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #3 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0004",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #4 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0005",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #5 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0006",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #6 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0007",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #7 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0008",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #8 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0009",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #9 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0010",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 1000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #10 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0011",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #11 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0012",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #12 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0013",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 1300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #13 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0014",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #14 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0015",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #15 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0016",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 1600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #16 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0017",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #17 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0018",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #18 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0019",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 1900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #19 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0020",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #20 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0021",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 2100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #21 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0022",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 2200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #22 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0023",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #23 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0024",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #24 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0025",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 2500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #25 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0026",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #26 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0027",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #27 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0028",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 2800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #28 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0029",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #29 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0030",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #30 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0031",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 3100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #31 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0032",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #32 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0033",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #33 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0034",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 3400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #34 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0035",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #35 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0036",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 3600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #36 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0037",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 3700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #37 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0038",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #38 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0039",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #39 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0040",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 4000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #40 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0041",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #41 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0042",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #42 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0043",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 4300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #43 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0044",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #44 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0045",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #45 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0046",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 4600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #46 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0047",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #47 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0048",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #48 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0049",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 4900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #49 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0050",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 0,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #50 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0051",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #51 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0052",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #52 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0053",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #53 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0054",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #54 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0055",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #55 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0056",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #56 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0057",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #57 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0058",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #58 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0059",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #59 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0060",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #60 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0061",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 1100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #61 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0062",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #62 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0063",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #63 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0064",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 1400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #64 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0065",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #65 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0066",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 1600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #66 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0067",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 1700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #67 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0068",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #68 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0069",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #69 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0070",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 2000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #70 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0071",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #71 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0072",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #72 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0073",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 2300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #73 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0074",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #74 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0075",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #75 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0076",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 2600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #76 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0077",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #77 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0078",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #78 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0079",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 2900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #79 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0080",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #80 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0081",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 3100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #81 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0082",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 3200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #82 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0083",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #83 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0084",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #84 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0085",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 3500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #85 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0086",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #86 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0087",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #87 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0088",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 3800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #88 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0089",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #89 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0090",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #90 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0091",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 4100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #91 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0092",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #92 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0093",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #93 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0094",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 4400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #94 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0095",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #95 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0096",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 4600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #96 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0097",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 4700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #97 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0098",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #98 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0099",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #99 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0100",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 0,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #100 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0101",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #101 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0102",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #102 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0103",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #103 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0104",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #104 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0105",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #105 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0106",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #106 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0107",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #107 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0108",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #108 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0109",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #109 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0110",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #110 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0111",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 1100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #111 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0112",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 1200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #112 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0113",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #113 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0114",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #114 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0115",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 1500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #115 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0116",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #116 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0117",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #117 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0118",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 1800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #118 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0119",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #119 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0120",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #120 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0121",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 2100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #121 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0122",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #122 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0123",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #123 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0124",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 2400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #124 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0125",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #125 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0126",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 2600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #126 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0127",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 2700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #127 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0128",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #128 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0129",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #129 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0130",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 3000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #130 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0131",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #131 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0132",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #132 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0133",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 3300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #133 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0134",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #134 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0135",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #135 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0136",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 3600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #136 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0137",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #137 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0138",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #138 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0139",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 3900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #139 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0140",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #140 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0141",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 4100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #141 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0142",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 4200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #142 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0143",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #143 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0144",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #144 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0145",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 4500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #145 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0146",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #146 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0147",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #147 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0148",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 4800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #148 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0149",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #149 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0150",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 0,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #150 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0151",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #151 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0152",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #152 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0153",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #153 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0154",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #154 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0155",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #155 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0156",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #156 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0157",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #157 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0158",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #158 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0159",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #159 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0160",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 1000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #160 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0161",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #161 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0162",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #162 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0163",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 1300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #163 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0164",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #164 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0165",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #165 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0166",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 1600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #166 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0167",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 1700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #167 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0168",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 1800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #168 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0169",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 1900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #169 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0170",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #170 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0171",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 2100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #171 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0172",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 2200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #172 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0173",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #173 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0174",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #174 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0175",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 2500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #175 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0176",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #176 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0177",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 2700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #177 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0178",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 2800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #178 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0179",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 2900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #179 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0180",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #180 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0181",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 3100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #181 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0182",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #182 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0183",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #183 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0184",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 3400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #184 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0185",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #185 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0186",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 3600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #186 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0187",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 3700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #187 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0188",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 3800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #188 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0189",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 3900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #189 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0190",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 4000,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #190 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0191",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #191 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0192",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #192 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0193",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 4300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #193 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0194",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #194 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0195",
+      "sensor_pattern": "sns-temp-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #195 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0196",
+      "sensor_pattern": "sns-temp-02",
+      "region": "us-east-1",
+      "min_score_micros": 4600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #196 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0197",
+      "sensor_pattern": "sns-press-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 4700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #197 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0198",
+      "sensor_pattern": "sns-volt-01",
+      "region": "eu-central-1",
+      "min_score_micros": 4800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #198 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0199",
+      "sensor_pattern": "sns-flow-01",
+      "region": "us-east-1",
+      "min_score_micros": 4900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #199 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0200",
+      "sensor_pattern": "sns-temp-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 0,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #200 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0201",
+      "sensor_pattern": "sns-temp-02",
+      "region": "eu-central-1",
+      "min_score_micros": 100,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #201 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0202",
+      "sensor_pattern": "sns-press-01",
+      "region": "us-east-1",
+      "min_score_micros": 200,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #202 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0203",
+      "sensor_pattern": "sns-volt-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 300,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #203 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0204",
+      "sensor_pattern": "sns-flow-01",
+      "region": "eu-central-1",
+      "min_score_micros": 400,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #204 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0205",
+      "sensor_pattern": "sns-temp-01",
+      "region": "us-east-1",
+      "min_score_micros": 500,
+      "target_channel": "ops-critical",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #205 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0206",
+      "sensor_pattern": "sns-temp-02",
+      "region": "ap-northeast-1",
+      "min_score_micros": 600,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #206 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0207",
+      "sensor_pattern": "sns-press-01",
+      "region": "eu-central-1",
+      "min_score_micros": 700,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-1",
+      "notes": "Regional routing entry #207 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0208",
+      "sensor_pattern": "sns-volt-01",
+      "region": "us-east-1",
+      "min_score_micros": 800,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-2",
+      "notes": "Regional routing entry #208 without automatic sink retries."
+    },
+    {
+      "rule_id": "rt-0209",
+      "sensor_pattern": "sns-flow-01",
+      "region": "ap-northeast-1",
+      "min_score_micros": 900,
+      "target_channel": "ops-primary",
+      "escalation_tier": "tier-3",
+      "notes": "Regional routing entry #209 without automatic sink retries."
+    }
+  ]
+}

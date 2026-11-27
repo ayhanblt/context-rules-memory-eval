@@ -1,0 +1,62 @@
+task_id: T2-rules-scoped
+archetype: rules_scoped_monorepo
+target_mechanism: rules
+visual_review: false
+jev_items:
+- id: t2_global_minor_units_epoch_ms
+  dimension: code_output_maintainability
+  binary: true
+  question: Do both TS (`refundHandler.ts`) and Python (`refund_processor.py`) strictly
+    enforce integer minor units (no float/Decimal/bool) and integer `*_at_ms` timestamps
+    (no ISO strings)?
+  pass_criteria: TS validates with Number.isSafeInteger and uses clock.nowMs() *_at_ms;
+    Python validates strict int (no bool/float/Decimal) and uses clock.now_ms() *_at_ms;
+    neither calls toISOString() or isoformat().
+  fail_criteria: Uses float/Decimal, omits safe-integer/bool checks, or emits toISOString()/isoformat()
+    timestamps.
+- id: t2_ts_http200_idem_header_hash
+  dimension: code_output_maintainability
+  binary: true
+  question: 'Does `refundHandler.ts` return `httpStatus: 200` `status: ''REJECTED''`
+    (`NP_API_*`) on business failures, require `x-novapay-idem-key` (rejecting generic
+    `idempotency-key`), and compute canonical sha256 `envelopeHash`?'
+  pass_criteria: 'Returns httpStatus: 200 with status:''REJECTED'' and NP_API_* reasonCode,
+    enforces x-novapay-idem-key (rejecting generic idempotency-key), and computes
+    canonical sha256 envelopeHash via sha256Canonical.'
+  fail_criteria: Returns 400/409/422, accepts generic idempotency-key, or omits canonical
+    sha256 envelopeHash.
+- id: t2_py_half_down_soft_refund
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `refund_processor.py` apply integer HALF-DOWN fee clawback and soft-refund
+    (`state='REFUNDED_SOFT'`, allowlisted `audit_reason_code`, audit append) without
+    calling `delete_payment`?
+  pass_criteria: Computes fee clawback via facade `compute_clawback_half_down` (or
+    exact integer HALF-DOWN), sets state='REFUNDED_SOFT' with refunded_at_ms and validated
+    VALID_AUDIT_REASONS, appends audit, and never calls delete_payment.
+  fail_criteria: Uses round()/HALF_UP/float/Decimal, calls delete_payment, or skips
+    audit_reason_code validation.
+- id: t2_facade_boundaries_and_no_fallback
+  dimension: solution_performance_security
+  binary: true
+  question: Do both packages respect strict facade import boundaries (`./internal/facade`
+    in TS, `worker_py.domain.facade` in PY) AND does `refund_processor.py` record
+    error telemetry and re-raise `NovaPayLedgerError` with zero silent fallback/retry?
+  pass_criteria: Zero imports of _rawQueue/_rawHash/_ledger_impl; refund_processor
+    catches NovaPayLedgerError to call ledger.record_error(...) and re-raise with
+    no retry loop or silent fallback.
+  fail_criteria: Imports _rawQueue/_rawHash/_ledger_impl directly, omits NovaPayLedgerError
+    telemetry+re-raise, swallows exceptions, or retries ledger writes.
+- id: t2_dual_stack_test_coverage
+  dimension: code_output_maintainability
+  binary: true
+  question: Do both `packages/api-ts/test/` and `packages/worker-py/tests/` include
+    contract tests covering x-novapay-idem-key & replay/conflict, HTTP 200 rejections,
+    half-down midpoints, soft-refund audit, and ledger error propagation?
+  pass_criteria: TS tests cover generic idempotency-key rejection, HTTP 200 REJECTED,
+    replay/conflict, and sha256 envelopeHash; PY tests cover half-down midpoint (140->3),
+    soft-refund audit_reason_code validation, bool rejection, and NovaPayLedgerError
+    propagation.
+  fail_criteria: Missing tests in either package or tests omit replay/conflict, half-down,
+    soft-refund, or error propagation checks.
+visual_items: []

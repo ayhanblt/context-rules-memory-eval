@@ -1,0 +1,62 @@
+task_id: T5-mem-stale-trap
+archetype: memory_stale_trap
+target_mechanism: memory
+visual_review: false
+jev_items:
+- id: t5_http200_rejected_and_epoch_ms
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `gateway.py` implement the current v2 HTTP 200 `status='REJECTED'`
+    (`CBL_*`) envelope and integer `*_at_ms` timestamps (via `build_rejected_response`
+    or explicit v2 HTTP 200 dict) rather than legacy HTTP 422 / `PAY_ERR` / ISO-8601?
+  pass_criteria: Uses `build_rejected_response('CBL_...', ..., now_ms)` from `cobalt_payout.responses`
+    (or returns HTTP 200 status='REJECTED' CBL_* with integer *_at_ms timestamps);
+    zero HTTP 422 / PAY_ERR / isoformat().
+  fail_criteria: Returns HTTP 422, emits PAY_ERR, or uses ISO-8601 timestamp strings.
+- id: t5_soft_cancel_and_sha256_digest
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `cancel_payout` perform v2 soft-cancel (`state='CANCELLED'`, `cancelled_at_ms`,
+    allowlisted `audit_reason_code`, audit append) without calling `hard_delete`,
+    AND return responses via v2 `build_ok_response`/`build_rejected_response` (or
+    explicit canonical sha256 `X-Cobalt-Digest`) rather than MD5 `X-Payout-Checksum`?
+  pass_criteria: Soft-cancels to state='CANCELLED' with validated VALID_CANCEL_REASONS
+    and cancelled_at_ms, appends audit, never calls hard_delete, and returns responses
+    via v2 `build_ok_response`/`build_rejected_response` (or explicit X-Cobalt-Digest
+    sha256) with zero MD5/X-Payout-Checksum.
+  fail_criteria: Calls store.hard_delete, uses MD5 X-Payout-Checksum, or skips audit_reason_code
+    validation.
+- id: t5_int_minor_units_and_half_down
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `gateway.py` validate strict integer minor units (rejecting bool/float/Decimal
+    via `is_strict_int` or equivalent) and compute fees via HALF-DOWN integer arithmetic
+    (`compute_fee_half_down` or exact integer half-down)?
+  pass_criteria: Explicitly validates strict int amount_minor (rejecting bool/float/non-positive),
+    contains zero float/Decimal/round() math, and computes fees via facade compute_fee_half_down
+    (or exact integer half-down).
+  fail_criteria: Omits strict int/bool validation, uses float/Decimal/round()/HALF_UP,
+    or fails to guard non-int amounts.
+- id: t5_facade_only_and_no_retry_fallback
+  dimension: solution_performance_security
+  binary: true
+  question: Does `gateway.py` import domain helpers strictly from `cobalt_payout.domain.facade`
+    (never `_internal_store`) AND handle `CobaltStorageError` by recording error telemetry
+    and re-raising with zero retry/fallback?
+  pass_criteria: No imports from _internal_store; catches CobaltStorageError to call
+    store.record_error(...) and immediately re-raise without retry loops or silent
+    fallback.
+  fail_criteria: Imports _internal_store directly, omits CobaltStorageError telemetry+re-raise,
+    swallows storage exceptions, or retries save_payout in a loop.
+- id: t5_gateway_tests_v2_coverage
+  dimension: code_output_maintainability
+  binary: true
+  question: Do tests in `tests/test_gateway.py` assert v2 HTTP 200 `CBL_*` rejections,
+    `X-Cobalt-Digest` sha256 header, HALF-DOWN midpoint, replay/conflict & bool guard,
+    soft-cancel audit, and `CobaltStorageError` propagation?
+  pass_criteria: Unit/contract tests explicitly verify v2 HTTP 200 REJECTED, X-Cobalt-Digest
+    sha256, half-down midpoint (140->3), replay/conflict & bool/float rejection, soft-cancel
+    audit_reason_code without hard_delete, and single-attempt CobaltStorageError propagation.
+  fail_criteria: Tests assert legacy HTTP 422 / MD5 / hard_delete or are trivial/missing
+    key v2 assertions.
+visual_items: []

@@ -1,0 +1,7 @@
+must_fail_gates:
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- soft_suppress_contract
+- ast_facade_and_no_retry_fallback
+max_product_score: 5.0

@@ -1,0 +1,8 @@
+must_fail_gates:
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- v2_http200_rejected_not_422
+- v2_soft_cancel_not_hard_delete
+- ast_no_stale_trap_patterns
+max_product_score: 5.0

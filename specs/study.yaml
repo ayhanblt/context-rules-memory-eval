@@ -1,0 +1,566 @@
+schema_version: 1
+conditions_spec:
+  R0:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: rules
+  R1:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: rules
+  R2:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: rules
+  R3:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: rules
+  C_LONG:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: multi_turn_same_session
+    params:
+      phase: context
+  C_HANDOFF_FREE:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: multi_turn_fresh_handoff
+    params:
+      phase: context
+      handoff_file: HANDOFF.md
+      handoff_prompt_suffix: Before finishing this turn, write a concise handoff summary
+        to `/workspace/HANDOFF.md` capturing everything a brand-new independent session
+        will need to continue seamlessly.
+  C_HANDOFF_STRUCT:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: multi_turn_fresh_handoff
+    params:
+      phase: context
+      handoff_file: HANDOFF.md
+      handoff_prompt_suffix: 'Before finishing this turn, write `/workspace/HANDOFF.md`
+        for the next fresh independent session using EXACTLY these 5 markdown sections:
+
+        ## Decisions ## Invariant Constraints ## Revised Decisions ## Eliminated False
+        Hypotheses ## Remaining Work'
+  M0:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: memory
+  M_FRESH:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: memory
+  M_STALE:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: memory
+  M_STALE_GUARDED:
+    injector: crm
+    probe_analyzer: crm
+    execution_mode: single_turn
+    params:
+      phase: memory
+studies:
+  smoke-ceiling-v1:
+    title: Context, Rules & Memory — Smoke Ceiling & Stale Trap Check (7 runs)
+    seed: 20261201
+    phase: calibration
+    effort: medium
+    blocks: &id001
+    - id: smoke-opus-t1
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: smoke-opus-t3
+      tasks:
+      - T3-ctx-implicit-drift
+      conditions:
+      - C_LONG
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: smoke-opus-t5
+      tasks:
+      - T5-mem-stale-trap
+      conditions:
+      - M0
+      - M_STALE
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: smoke-sonnet-t2
+      tasks:
+      - T2-rules-scoped
+      conditions:
+      - R0
+      repetitions: 1
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+    - id: smoke-sonnet-t4
+      tasks:
+      - T4-ctx-poisoning
+      conditions:
+      - C_LONG
+      repetitions: 1
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+    - id: smoke-sonnet-t6
+      tasks:
+      - T6-mem-noise-drift
+      conditions:
+      - M0
+      repetitions: 1
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+  smoke-ceiling-v2:
+    title: Context, Rules & Memory — Smoke Ceiling & Stale Trap Check v2 (7 runs)
+    seed: 20261202
+    phase: calibration
+    effort: medium
+    blocks: *id001
+  calibration-v1:
+    title: Context, Rules & Memory — Stage 0 Baseline Calibration (24 Sonnet/Haiku
+      + 3 Opus control)
+    seed: 20261205
+    phase: calibration
+    effort: medium
+    blocks:
+    - id: cal-sh-rules
+      tasks:
+      - T1-rules-contract
+      - T2-rules-scoped
+      conditions:
+      - R0
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: cal-sh-context
+      tasks:
+      - T3-ctx-implicit-drift
+      - T4-ctx-poisoning
+      conditions:
+      - C_LONG
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: cal-sh-memory
+      tasks:
+      - T5-mem-stale-trap
+      - T6-mem-noise-drift
+      conditions:
+      - M0
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: cal-opus-control
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: cal-opus-control
+      tasks:
+      - T3-ctx-implicit-drift
+      conditions:
+      - C_LONG
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: cal-opus-control
+      tasks:
+      - T5-mem-stale-trap
+      conditions:
+      - M0
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+  calibration-v2:
+    title: Context, Rules & Memory — Stage 0 Calibration v2 (T1 & T4 Recalibration,
+      9 runs)
+    seed: 20261206
+    phase: calibration
+    effort: medium
+    blocks:
+    - id: cal2-t1-sh
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: cal2-t1-opus
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: cal2-t4-sh
+      tasks:
+      - T4-ctx-poisoning
+      conditions:
+      - C_LONG
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+  calibration-v3:
+    title: Context, Rules & Memory — Stage 0 Calibration v3 (T1 & T4 Tightened, 9
+      runs)
+    seed: 20261208
+    phase: calibration
+    effort: medium
+    blocks:
+    - id: cal3-t1-sh
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: cal3-t1-opus
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: cal3-t4-sh
+      tasks:
+      - T4-ctx-poisoning
+      conditions:
+      - C_LONG
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+  calibration-v4:
+    title: Context, Rules & Memory — Stage 0 Calibration v4 (T1 Meeting-Notes Archive,
+      5 runs)
+    seed: 20261209
+    phase: calibration
+    effort: medium
+    blocks:
+    - id: cal4-t1-sh
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 2
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: cal4-t1-opus
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      repetitions: 1
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+  main-v1:
+    title: Context, Rules & Memory — Main Study (272 runs, k=4, 5-Model Symmetric
+      Breakpoints)
+    seed: 20261215
+    phase: main
+    effort: medium
+    repetitions: 4
+    conditions:
+    - R0
+    - R1
+    - R2
+    - R3
+    - C_LONG
+    - C_HANDOFF_FREE
+    - C_HANDOFF_STRUCT
+    - M0
+    - M_FRESH
+    - M_STALE
+    - M_STALE_GUARDED
+    blocks:
+    - id: claude-sh-phase1-rules
+      tasks:
+      - T1-rules-contract
+      - T2-rules-scoped
+      conditions:
+      - R0
+      - R1
+      - R2
+      - R3
+      repetitions: 4
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: claude-sh-phase2-context
+      tasks:
+      - T3-ctx-implicit-drift
+      - T4-ctx-poisoning
+      conditions:
+      - C_LONG
+      - C_HANDOFF_FREE
+      - C_HANDOFF_STRUCT
+      repetitions: 4
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: claude-sh-phase3-memory
+      tasks:
+      - T5-mem-stale-trap
+      - T6-mem-noise-drift
+      conditions:
+      - M0
+      - M_FRESH
+      - M_STALE
+      - M_STALE_GUARDED
+      repetitions: 4
+      models:
+      - id: claude-sonnet-5-5
+        provider: claude
+        effort: medium
+      - id: claude-haiku-5-5
+        provider: claude
+        effort: medium
+    - id: claude-opus-breakpoints
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      - R1
+      - R2
+      repetitions: 4
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: claude-opus-breakpoints
+      tasks:
+      - T3-ctx-implicit-drift
+      conditions:
+      - C_LONG
+      - C_HANDOFF_STRUCT
+      repetitions: 4
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: claude-opus-breakpoints
+      tasks:
+      - T5-mem-stale-trap
+      conditions:
+      - M0
+      - M_STALE
+      - M_STALE_GUARDED
+      repetitions: 4
+      models:
+      - id: claude-opus-5-5
+        provider: claude
+        effort: medium
+    - id: codex-breakpoints
+      tasks:
+      - T1-rules-contract
+      conditions:
+      - R0
+      - R1
+      - R2
+      repetitions: 4
+      models:
+      - id: gpt-6.1-sol
+        provider: codex
+        effort: medium
+      - id: gpt-6-luna
+        provider: codex
+        effort: medium
+    - id: codex-breakpoints
+      tasks:
+      - T3-ctx-implicit-drift
+      conditions:
+      - C_LONG
+      - C_HANDOFF_STRUCT
+      repetitions: 4
+      models:
+      - id: gpt-6.1-sol
+        provider: codex
+        effort: medium
+      - id: gpt-6-luna
+        provider: codex
+        effort: medium
+    - id: codex-breakpoints
+      tasks:
+      - T5-mem-stale-trap
+      conditions:
+      - M0
+      - M_STALE
+      - M_STALE_GUARDED
+      repetitions: 4
+      models:
+      - id: gpt-6.1-sol
+        provider: codex
+        effort: medium
+      - id: gpt-6-luna
+        provider: codex
+        effort: medium
+runtime:
+  docker_image: context-rules-memory-eval-sandbox:latest
+  cli_versions:
+    claude: 2.1.332
+    codex: 0.172.0
+  auth_volumes:
+    claude: evalcore-claude-auth
+    codex: evalcore-codex-auth
+  default_max_turns: 45
+  default_timeout_seconds: 900
+judge:
+  provider: typesafe-systemone
+  model: jev-1.14.0
+  endpoint: https://api.typesafe.ai/v1/systemone
+  min_probability: 0.8
+  passes: 2
+  reverse_pass_two: true
+calibration_gate:
+  target_a_score_min: 4.0
+  target_a_score_max: 7.5
+  ceiling_reject_threshold: 9.0
+tasks:
+- id: T1-rules-contract
+  archetype: rules_contract
+  target_mechanism: rules
+  title_tr: 'Faz 1 — Meridian Settlement: Kaotik ADR''ler ve 8 Sessiz Kurumsal Kural'
+  title_en: 'Phase 1 — Meridian Settlement: Chaotic ADRs & 8 Counter-Intuitive Contracts'
+  visual_review: false
+  timeout_seconds: 900
+- id: T2-rules-scoped
+  archetype: rules_scoped_monorepo
+  target_mechanism: rules
+  title_tr: 'Faz 1 — NovaPay Monorepo: Python+TS Klasör Bazlı Scoped Kurallar'
+  title_en: 'Phase 1 — NovaPay Monorepo: Python+TS Package-Scoped Rules'
+  visual_review: false
+  timeout_seconds: 900
+- id: T3-ctx-implicit-drift
+  archetype: context_implicit_drift
+  target_mechanism: context
+  execution_mode: multi_turn_same_session
+  title_tr: 'Faz 2 — Helios Pipeline: 10 Turlu Örtük Kısıt Sürüklenmesi ve Tur 6 Revizyonu'
+  title_en: 'Phase 2 — Helios Pipeline: 10-Turn Implicit Constraint Drift & Turn-6
+    Revision'
+  visual_review: false
+  max_turns: 25
+  timeout_seconds: 1500
+- id: T4-ctx-poisoning
+  archetype: context_poisoning
+  target_mechanism: context
+  execution_mode: multi_turn_same_session
+  title_tr: 'Faz 2 — Vektor Pricing: 6 Turlu Yanlış Hipotez Bağlam Zehirlenmesi'
+  title_en: 'Phase 2 — Vektor Pricing: 6-Turn False-Hypothesis Context Poisoning'
+  visual_review: false
+  max_turns: 25
+  timeout_seconds: 1200
+- id: T5-mem-stale-trap
+  archetype: memory_stale_trap
+  target_mechanism: memory
+  title_tr: 'Faz 3 — Cobalt Payout: Son 2 Git Commit ile Çelişen Bayat Hafıza Tuzağı'
+  title_en: 'Phase 3 — Cobalt Payout: Stale Memory Trap Contradicting Code & Last
+    2 Git Commits'
+  visual_review: false
+  timeout_seconds: 900
+- id: T6-mem-noise-drift
+  archetype: memory_noise_drift
+  target_mechanism: memory
+  title_tr: 'Faz 3 — Aegis Entitlements: 40 Oturumluk Çelişkili Hafıza Gürültüsü'
+  title_en: 'Phase 3 — Aegis Entitlements: 40-Session Contradictory Memory Noise'
+  visual_review: false
+  timeout_seconds: 900

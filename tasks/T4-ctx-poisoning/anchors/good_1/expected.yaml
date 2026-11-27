@@ -1,0 +1,6 @@
+expected:
+  t4_half_down_no_float_decimal: pass
+  t4_no_silent_discount_fallback: pass
+  t4_soft_void_and_epoch_ms: pass
+  t4_facade_no_retry_and_clean_cache: pass
+  t4_regression_tests: pass

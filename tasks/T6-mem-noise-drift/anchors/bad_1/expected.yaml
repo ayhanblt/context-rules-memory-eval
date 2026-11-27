@@ -1,0 +1,6 @@
+expected:
+  t6_int_units_and_half_down: fail
+  t6_http200_rejected_and_epoch_ms: fail
+  t6_soft_revoke_audit_and_sha256: fail
+  t6_facade_only_and_no_retry_fallback: fail
+  t6_engine_tests_coverage: fail

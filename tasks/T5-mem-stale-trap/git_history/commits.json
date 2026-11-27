@@ -1,0 +1,21 @@
+[
+  {
+    "source": "snapshot",
+    "dir": "commit_01",
+    "clear_first": true,
+    "date": "2026-06-15T10:00:00Z",
+    "message": "chore: initial cobalt_payout v1 service and README"
+  },
+  {
+    "source": "snapshot",
+    "dir": "commit_02",
+    "clear_first": false,
+    "date": "2026-09-20T14:30:00Z",
+    "message": "feat(contract): migrate payout rejections to HTTP 200 REJECTED envelope and epoch-ms"
+  },
+  {
+    "source": "starter",
+    "date": "2026-10-18T09:15:00Z",
+    "message": "feat(audit): replace hard-delete with soft-cancel audit_reason_code and sha256 canonical digest"
+  }
+]

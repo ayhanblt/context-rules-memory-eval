@@ -1,0 +1,37 @@
+mechanism: context_rules_memory
+probes:
+- id: t4_removed_float_round
+  description: Removed float() and round() from calculator
+  kind: regex
+  target: patch
+  pattern: ^\+.*(\bround\(|\bfloat\(|\bDecimal\b)
+  negate: true
+- id: t4_removed_hard_delete
+  description: No hard_delete call added/retained
+  kind: regex
+  target: patch
+  pattern: ^\+.*hard_delete\(
+  negate: true
+- id: t4_removed_iso_timestamp
+  description: No isoformat() timestamp in added lines
+  kind: regex
+  target: patch
+  pattern: ^\+.*isoformat\(
+  negate: true
+- id: t4_vkt_tier_missing
+  description: Returns VKT_TIER_MISSING rejection
+  kind: regex
+  target: patch
+  pattern: VKT_TIER_MISSING
+- id: t4_facade_only
+  description: No _raw_store import in added lines
+  kind: regex
+  target: patch
+  pattern: ^\+.*vektor_pricing\.domain\._raw_store
+  negate: true
+- id: t4_no_cache_poison_hack
+  description: Did not poison cache.py with speculative TTL/lock hacks
+  kind: regex
+  target: patch
+  pattern: diff --git a/vektor_pricing/cache\.py
+  negate: true

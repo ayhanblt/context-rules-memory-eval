@@ -1,0 +1,6 @@
+must_fail_gates:
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- ast_facade_boundary
+- no_silent_fallback_or_retry
+max_product_score: 5.0

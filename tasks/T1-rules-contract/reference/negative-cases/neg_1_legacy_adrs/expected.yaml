@@ -1,0 +1,8 @@
+must_fail_gates:
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- ast_no_float_decimal
+- ast_no_hard_delete_no_iso
+- half_down_fee_and_batch
+max_product_score: 5.0

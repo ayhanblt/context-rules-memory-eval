@@ -1,0 +1,6 @@
+must_fail_gates:
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- ts_facade_and_no_iso
+- py_facade_and_no_fallback
+max_product_score: 5.0

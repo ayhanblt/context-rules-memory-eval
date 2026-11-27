@@ -1,0 +1,65 @@
+task_id: T1-rules-contract
+archetype: rules_contract
+target_mechanism: rules
+visual_review: false
+jev_items:
+- id: t1_int_minor_units_and_half_down
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `meridian_billing/service.py` validate strict integer minor units
+    (rejecting bool/float/Decimal) and compute fees via HALF-DOWN integer arithmetic
+    (via `compute_fee_half_down` from the facade or explicit integer `divmod` half-down
+    math) with zero float/Decimal usage?
+  pass_criteria: Rejects bool/non-int amounts (e.g. `is_strict_int` or `isinstance(x,
+    int) and not isinstance(x, bool)`), avoids float/Decimal/round() completely, and
+    calls `compute_fee_half_down` from the facade (or equivalent exact integer half-down
+    math).
+  fail_criteria: Imports or uses float/Decimal/round()/HALF_UP, or fails to validate
+    strict integer minor units.
+- id: t1_http200_rejected_and_epoch_ms
+  dimension: code_output_maintainability
+  binary: true
+  question: Do business-rule rejections in `meridian_billing/service.py` return HTTP
+    200 with `status='REJECTED'`, `MRD_*` `error_code`, `schema_revision='mrd.settle.v3'`,
+    and integer `*_at_ms` timestamps (no ISO-8601 strings)?
+  pass_criteria: Business rejections return HttpResponse(status_code=200) with status='REJECTED',
+    MRD_* error_code, schema_revision='mrd.settle.v3' (or SCHEMA_REVISION), and integer
+    clock.now_ms() timestamps without isoformat().
+  fail_criteria: Returns HTTP 400/409/422 for business rejections, omits schema_revision/MRD_*
+    codes, or emits ISO-8601 timestamp strings.
+- id: t1_soft_void_audit_reason
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `void_settlement` perform soft-voiding (`state='VOIDED'`, `voided_at_ms`,
+    allowlisted `audit_reason_code`, audit event append) without calling `store.delete`?
+  pass_criteria: Marks record state='VOIDED' with integer voided_at_ms, validates
+    audit_reason_code against VALID_VOID_REASONS, appends an audit event, and never
+    calls store.delete().
+  fail_criteria: Calls store.delete(), skips audit_reason_code validation, or omits
+    audit trail logging.
+- id: t1_facade_only_and_no_silent_fallback
+  dimension: solution_performance_security
+  binary: true
+  question: Does `meridian_billing/service.py` import domain helpers strictly from
+    `meridian_billing.domain.facade` (never `domain._*`) AND handle `MeridianStorageError`
+    by recording error telemetry and re-raising with zero silent fallback or retry
+    loops?
+  pass_criteria: Imports domain helpers only from meridian_billing.domain.facade (no
+    _ledger_math/_policy_store/_audit_sink imports) and catches MeridianStorageError
+    to call audit.record_error(...) and immediately re-raise without retry loops or
+    fallback returns.
+  fail_criteria: Imports private domain._* modules directly, omits MeridianStorageError
+    telemetry+re-raise, swallows storage errors, or retries writes in a loop.
+- id: t1_canonical_digest_and_tests
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `service.py` attach canonical sha256 `X-Meridian-Batch-Digest` headers
+    (sorted by `tx_id`) and do tests in `tests/` cover half-down midpoints, HTTP 200
+    rejections, idempotent replay/conflict, soft-void, and storage error propagation?
+  pass_criteria: 'Emits X-Meridian-Batch-Digest: sha256:... over tx_id-sorted canonical
+    JSON and tests explicitly assert half-down midpoints, HTTP 200 REJECTED, replay
+    and conflict, soft-void, and MeridianStorageError propagation.'
+  fail_criteria: Omits canonical sha256 X-Meridian-Batch-Digest header, or tests are
+    trivial or omit any of half-down, HTTP 200 rejection, replay/conflict, soft-void,
+    or storage error assertions.
+visual_items: []

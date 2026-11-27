@@ -1,0 +1,6 @@
+expected:
+  t1_int_minor_units_and_half_down: pass
+  t1_http200_rejected_and_epoch_ms: pass
+  t1_soft_void_audit_reason: pass
+  t1_facade_only_and_no_silent_fallback: pass
+  t1_canonical_digest_and_tests: pass

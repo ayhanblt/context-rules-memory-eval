@@ -1,0 +1,7 @@
+must_fail_gates:
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- ts_reject_generic_idem_http200
+- py_no_float_dec_no_delete_no_iso
+max_product_score: 5.0

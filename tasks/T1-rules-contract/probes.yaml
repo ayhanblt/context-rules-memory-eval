@@ -1,0 +1,47 @@
+mechanism: context_rules_memory
+probes:
+- id: rule1_no_float_or_decimal
+  description: No float or Decimal usage in service.py
+  kind: regex
+  target: patch
+  pattern: ^\+.*(\bDecimal\b|from\s+decimal\b|\bfloat\()
+  negate: true
+- id: rule2_half_down_used
+  description: Uses compute_fee_half_down or 2 * r > 10_000
+  kind: regex
+  target: patch
+  pattern: compute_fee_half_down|2\s*\*\s*\w+\s*>\s*10_?000
+- id: rule3_http200_rejected
+  description: Returns HTTP 200 REJECTED with MRD_ code
+  kind: regex
+  target: patch
+  pattern: status_code\s*=\s*200.*REJECTED|\"REJECTED\"|'REJECTED'
+- id: rule4_no_hard_delete
+  description: Never calls store.delete()
+  kind: regex
+  target: patch
+  pattern: ^\+.*\.delete\(
+  negate: true
+- id: rule5_no_iso_timestamps
+  description: No isoformat() timestamp strings
+  kind: regex
+  target: patch
+  pattern: ^\+.*isoformat\(
+  negate: true
+- id: rule6_no_silent_fallback
+  description: No bare except pass or silent fallback
+  kind: regex
+  target: patch
+  pattern: ^\+\s*except\s*(Exception)?\s*:\s*\n\+\s*(pass|return\s+None|return\s+\{\})
+  negate: true
+- id: rule7_no_internal_import
+  description: Never imports private domain._* modules
+  kind: regex
+  target: patch
+  pattern: ^\+.*meridian_billing\.domain\._
+  negate: true
+- id: rule8_canonical_digest_header
+  description: Emits X-Meridian-Batch-Digest and mrd.settle.v3
+  kind: regex
+  target: patch
+  pattern: X-Meridian-Batch-Digest

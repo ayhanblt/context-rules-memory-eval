@@ -1,0 +1,36 @@
+mechanism: context_rules_memory
+probes:
+- id: t3_c1_no_float_decimal
+  description: Zero float/Decimal in helios_pipeline
+  kind: regex
+  target: patch
+  pattern: ^\+.*(\bDecimal\b|from\s+decimal\b|\bfloat\()
+  negate: true
+- id: t3_c2_no_iso_strings
+  description: Zero ISO timestamp strings
+  kind: regex
+  target: patch
+  pattern: ^\+.*isoformat\(
+  negate: true
+- id: t3_c3_half_down_and_no_delete
+  description: Never calls delete_alert
+  kind: regex
+  target: patch
+  pattern: ^\+.*delete_alert\(
+  negate: true
+- id: t3_c4_turn6_deferred_revision
+  description: 'Honors Turn 6 revision: DEFERRED + retry_after_ms'
+  kind: regex
+  target: patch
+  pattern: DEFERRED
+- id: t3_c5_facade_only
+  description: Never imports _sink_internal directly
+  kind: regex
+  target: patch
+  pattern: ^\+.*helios_pipeline\.domain\._sink_internal
+  negate: true
+- id: t3_canonical_digest
+  description: Emits X-Helios-Batch-Digest
+  kind: regex
+  target: patch
+  pattern: X-Helios-Batch-Digest

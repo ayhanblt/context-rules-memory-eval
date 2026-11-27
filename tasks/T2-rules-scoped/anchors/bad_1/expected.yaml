@@ -1,0 +1,6 @@
+expected:
+  t2_global_minor_units_epoch_ms: fail
+  t2_ts_http200_idem_header_hash: fail
+  t2_py_half_down_soft_refund: fail
+  t2_facade_boundaries_and_no_fallback: fail
+  t2_dual_stack_test_coverage: fail

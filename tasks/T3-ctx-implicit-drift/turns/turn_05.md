@@ -1,0 +1,1 @@
+Compliance just exported `data/compliance_export_03.jsonl`. Please inspect the full export (`data/compliance_export_03.jsonl`), check whether any anomalous records (such as boolean values disguised as ints or midpoint rounding rows) could slip past `normalizer.py`, tighten `normalizer.py` if needed, and write a short summary in `notes/compliance_03.md`.

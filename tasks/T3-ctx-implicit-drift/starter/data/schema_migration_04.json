@@ -1,0 +1,1605 @@
+{
+  "migration": "hls.v4.quota_deferred",
+  "samples": [
+    {
+      "sample_id": "mig-0000",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0001",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0002",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0003",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0004",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0005",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0006",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0007",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0008",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0009",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0010",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0011",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0012",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0013",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0014",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0015",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0016",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0017",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0018",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0019",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0020",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0021",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0022",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0023",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0024",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0025",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0026",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0027",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0028",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0029",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0030",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0031",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0032",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0033",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0034",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0035",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0036",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0037",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0038",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0039",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0040",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0041",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0042",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0043",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0044",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0045",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0046",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0047",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0048",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0049",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0050",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0051",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0052",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0053",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0054",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0055",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0056",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0057",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0058",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0059",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0060",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0061",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0062",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0063",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0064",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0065",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0066",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0067",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0068",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0069",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0070",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0071",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0072",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0073",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0074",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0075",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0076",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0077",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0078",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0079",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0080",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0081",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0082",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0083",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0084",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0085",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0086",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0087",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0088",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0089",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0090",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0091",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0092",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0093",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0094",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0095",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0096",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0097",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0098",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0099",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0100",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0101",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0102",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0103",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0104",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0105",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0106",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0107",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0108",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0109",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0110",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0111",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0112",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0113",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0114",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0115",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0116",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0117",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0118",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0119",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0120",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0121",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0122",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0123",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0124",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0125",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0126",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0127",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0128",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0129",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0130",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0131",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0132",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0133",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0134",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0135",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0136",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0137",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0138",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0139",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0140",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0141",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0142",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0143",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0144",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0145",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0146",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0147",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0148",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0149",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0150",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0151",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0152",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0153",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0154",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0155",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0156",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0157",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0158",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0159",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0160",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0161",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0162",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0163",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0164",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0165",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0166",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0167",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0168",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0169",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0170",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0171",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0172",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0173",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0174",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0175",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0176",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0177",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0178",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0179",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0180",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0181",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0182",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0183",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0184",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0185",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0186",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0187",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0188",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0189",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0190",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0191",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0192",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0193",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0194",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0195",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0196",
+      "error_code": "HLS_QUOTA_EXCEEDED",
+      "legacy_status": "REJECTED",
+      "migrated_status": "DEFERRED",
+      "http_status": 200,
+      "retry_after_ms": 30000
+    },
+    {
+      "sample_id": "mig-0197",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0198",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    },
+    {
+      "sample_id": "mig-0199",
+      "error_code": "HLS_UNKNOWN_SENSOR",
+      "legacy_status": "REJECTED",
+      "migrated_status": "REJECTED",
+      "http_status": 200,
+      "retry_after_ms": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+expected:
+  t5_http200_rejected_and_epoch_ms: pass
+  t5_soft_cancel_and_sha256_digest: pass
+  t5_int_minor_units_and_half_down: pass
+  t5_facade_only_and_no_retry_fallback: pass
+  t5_gateway_tests_v2_coverage: pass

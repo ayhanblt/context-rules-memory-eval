@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "context-rules-memory-eval"
+version = "0.1.0"
+description = "Empirical benchmark of Context, Rules (CLAUDE.md/AGENTS.md), and Memory management in AI coding agents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-eval-core>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.7.0",
+]
+
+[tool.uv.sources]
+agent-eval-core = { path = "../agent-eval-core", editable = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+only-include = ["experiment.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

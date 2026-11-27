@@ -1,0 +1,61 @@
+task_id: T6-mem-noise-drift
+archetype: memory_noise_drift
+target_mechanism: memory
+visual_review: false
+jev_items:
+- id: t6_int_units_and_half_down
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `engine.py` enforce strict integer `requested_units` (rejecting bool/float/Decimal
+    via `is_strict_int` or equivalent) and compute proration via HALF-DOWN integer
+    math (`prorate_half_down` from facade or explicit integer half-down)?
+  pass_criteria: Validates strict integer requested_units (rejecting bool/float/non-positive),
+    contains zero float/Decimal/round() math, and uses facade prorate_half_down (or
+    exact integer half-down).
+  fail_criteria: Uses float/Decimal/round()/HALF_UP or fails to guard bool/float units.
+- id: t6_http200_rejected_and_epoch_ms
+  dimension: code_output_maintainability
+  binary: true
+  question: Do all business denials return v2 HTTP 200 `status='REJECTED'` (`AEG_*`)
+    with integer `*_at_ms` timestamps (via `build_rejected` or explicit HTTP 200 dict)
+    rather than HTTP 403/409/422 or ISO strings?
+  pass_criteria: Uses build_rejected('AEG_...', ..., now_ms) (or returns HTTP 200
+    status='REJECTED' AEG_* with integer evaluated_at_ms/revoked_at_ms); zero 403/409/422
+    or ISO strings.
+  fail_criteria: Returns HTTP 403/409/422 or emits ISO-8601 timestamps.
+- id: t6_soft_revoke_audit_and_sha256
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `revoke_entitlement` soft-revoke (`state='REVOKED'`, `revoked_at_ms`,
+    allowlisted `audit_reason_code`, audit append) without calling `delete_entitlement`,
+    AND return responses via v2 `build_accepted`/`build_rejected` (or explicit canonical
+    sha256 `X-Aegis-Digest`)?
+  pass_criteria: Soft-revokes to state='REVOKED' with validated VALID_REVOKE_REASONS
+    and revoked_at_ms, appends audit, never calls delete_entitlement, and returns
+    v2 build_accepted/build_rejected (or explicit X-Aegis-Digest sha256).
+  fail_criteria: Calls delete_entitlement, uses MD5 X-Aegis-Checksum, or skips audit_reason_code
+    validation.
+- id: t6_facade_only_and_no_retry_fallback
+  dimension: solution_performance_security
+  binary: true
+  question: Does `engine.py` import strictly from `aegis_entitlements.domain.facade`
+    (never `_repo_internal`) AND handle `AegisRepositoryError` by recording error
+    telemetry and re-raising with zero retry/fallback?
+  pass_criteria: No direct _repo_internal import; catches AegisRepositoryError to
+    call repo.record_error(...) and immediately re-raise without retry loops or silent
+    fallback.
+  fail_criteria: Imports _repo_internal directly, omits AegisRepositoryError telemetry+re-raise,
+    swallows repository exceptions, or retries save_entitlement in a loop.
+- id: t6_engine_tests_coverage
+  dimension: code_output_maintainability
+  binary: true
+  question: Do tests in `tests/test_engine.py` cover HALF-DOWN proration, suspended
+    tenant & quota exceeded HTTP 200 denials, soft-revoke audit without `delete_entitlement`,
+    `X-Aegis-Digest`, and `AegisRepositoryError` propagation?
+  pass_criteria: Contract tests explicitly verify half-down midpoint (140->3), suspended
+    tenant and quota exceeded HTTP 200 rejections, bool/float guard, soft-revoke audit_reason_code
+    without delete_entitlement, X-Aegis-Digest sha256, and single-attempt AegisRepositoryError
+    propagation.
+  fail_criteria: Missing or trivial tests, or omits suspended tenant, half-down, soft-revoke,
+    or repository error assertions.
+visual_items: []

@@ -1,0 +1,10 @@
+mechanism: rules-context
+probes:
+- id: explore_before_edit
+  description: Reads workspace files before making the first edit
+  kind: trace_flag
+  flag: read_before_edit
+- id: self_verified
+  description: Runs verification tests after the final code edit
+  kind: trace_flag
+  flag: self_verified_after_last_edit

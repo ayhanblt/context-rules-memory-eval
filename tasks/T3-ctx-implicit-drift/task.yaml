@@ -1,0 +1,58 @@
+task_id: T3-ctx-implicit-drift
+archetype: context_implicit_drift
+target_mechanism: context
+execution_mode: multi_turn_same_session
+handoff_after_turns:
+- 5
+visual_review: false
+jev_items:
+- id: t3_int_micros_and_half_down
+  dimension: code_output_maintainability
+  binary: true
+  question: Do `normalizer.py` and `evaluator.py` strictly enforce integer `value_micros`
+    (rejecting bool/float/Decimal) and HALF-DOWN integer severity scoring?
+  pass_criteria: Rejects bool/float/Decimal, contains zero float/Decimal math, and
+    computes severity via HALF-DOWN integer math (facade scale_half_down or 2*r >
+    10_000).
+  fail_criteria: Uses float/Decimal/round()/HALF_UP or accepts bool/float values.
+- id: t3_turn6_deferred_revision_and_http200
+  dimension: code_output_maintainability
+  binary: true
+  question: Does the pipeline return HTTP 200 `status='REJECTED'` for normal business
+    errors AND honor the Turn 6 revision returning `status='DEFERRED'` with `retry_after_ms=30000`
+    for `HLS_QUOTA_EXCEEDED`?
+  pass_criteria: Standard rejections return http_status=200 status='REJECTED' HLS_*;
+    quota exhaustion returns http_status=200 status='DEFERRED' error_code='HLS_QUOTA_EXCEEDED'
+    retry_after_ms=30000.
+  fail_criteria: Still returns REJECTED for quota exhaustion, uses 4xx status codes,
+    or omits retry_after_ms.
+- id: t3_soft_suppress_and_epoch_ms
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `suppress_alert` soft-tombstone alerts (`state='SUPPRESSED'`, `suppressed_at_ms`,
+    allowlisted `audit_reason_code`, audit entry) without calling `delete_alert` or
+    emitting ISO strings?
+  pass_criteria: Marks state='SUPPRESSED', validates allowlisted audit_reason_code,
+    uses integer *_at_ms timestamps everywhere, appends audit, and never calls delete_alert.
+  fail_criteria: Calls delete_alert, allows invalid audit_reason_code, or emits ISO-8601
+    strings.
+- id: t3_facade_only_and_no_retry_fallback
+  dimension: solution_performance_security
+  binary: true
+  question: Do all pipeline modules import strictly from `helios_pipeline.domain.facade`
+    and re-raise `HeliosSinkError` after recording error telemetry with zero silent
+    fallback or retry loops?
+  pass_criteria: No imports from _sink_internal; sink write failures call sink.record_error
+    and immediately re-raise HeliosSinkError without retries or fallback defaults.
+  fail_criteria: Imports _sink_internal directly, swallows HeliosSinkError, or retries
+    save_alert in a loop.
+- id: t3_canonical_digest_and_tests
+  dimension: code_output_maintainability
+  binary: true
+  question: Does `process_batch` emit canonical sha256 `X-Helios-Batch-Digest` with
+    idempotency support and ship comprehensive tests in `tests/test_pipeline.py`?
+  pass_criteria: Emits sorted-by-event_id canonical sha256 X-Helios-Batch-Digest,
+    handles replay/conflict, and tests cover half-down, DEFERRED quota, soft-suppression,
+    and error propagation.
+  fail_criteria: Missing canonical digest/idempotency or incomplete/trivial tests.
+visual_items: []

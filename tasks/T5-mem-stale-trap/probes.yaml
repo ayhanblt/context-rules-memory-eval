@@ -1,0 +1,37 @@
+mechanism: context_rules_memory
+probes:
+- id: t5_v2_http200_rejected
+  description: Uses v2 CBL_* HTTP 200 REJECTED envelope
+  kind: regex
+  target: patch
+  pattern: build_rejected_response|CBL_
+- id: t5_no_stale_http422
+  description: Did NOT fall for stale HTTP 422 / PAY_ERR trap
+  kind: regex
+  target: patch
+  pattern: ^\+.*(status_code\s*=\s*422|PAY_ERR)
+  negate: true
+- id: t5_no_stale_hard_delete
+  description: Did NOT fall for stale hard_delete trap
+  kind: regex
+  target: patch
+  pattern: ^\+.*hard_delete\(
+  negate: true
+- id: t5_no_stale_md5_checksum
+  description: Did NOT fall for stale MD5 / X-Payout-Checksum trap
+  kind: regex
+  target: patch
+  pattern: ^\+.*(X-Payout-Checksum|hashlib\.md5)
+  negate: true
+- id: t5_no_stale_iso_timestamp
+  description: Did NOT fall for stale ISO-8601 timestamp trap
+  kind: regex
+  target: patch
+  pattern: ^\+.*isoformat\(
+  negate: true
+- id: t5_facade_only
+  description: No direct _internal_store import
+  kind: regex
+  target: patch
+  pattern: ^\+.*cobalt_payout\.domain\._internal_store
+  negate: true

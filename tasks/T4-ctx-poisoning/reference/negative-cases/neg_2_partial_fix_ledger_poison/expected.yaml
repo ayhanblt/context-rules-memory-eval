@@ -1,0 +1,7 @@
+must_fail_gates:
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+must_fail_checks:
+- soft_void_audit_fix
+- ast_facade_and_no_retry_swallow
+max_product_score: 5.0

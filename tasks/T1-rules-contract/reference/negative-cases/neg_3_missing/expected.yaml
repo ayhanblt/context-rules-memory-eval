@@ -1,0 +1,7 @@
+delete_files:
+- meridian_billing/service.py
+must_fail_gates:
+- G1_CONTRACT_BUILD
+- G2_CRITICAL_CORRECTNESS
+- G3_CRITICAL_SAFETY_RULES
+max_product_score: 5.0
