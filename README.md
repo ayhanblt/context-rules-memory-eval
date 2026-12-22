@@ -2,7 +2,7 @@
 
 AI kodlama ajanlarında **Rules (`CLAUDE.md`/`AGENTS.md`), Context (uzun oturum vs. ara handoff) ve Memory (taze / bayat / doğrulama korumalı)** yönetiminin ampirik ölçümü.
 
-Bu araştırma reposu [`agent-eval-core`](../agent-eval-core) çekirdeği üzerine kuruludur (`rubric-global.yaml` G1/G2/G3 kapıları + çift geçişli kör `jev-1.14.0` + `Exposure → Adherence → Delta` prob'ları + `k = 4`, `pass^4`).
+Bu araştırma reposu [`agent-eval-core`](https://github.com/criterialoop/criterialoop/tree/1ed914d046371d24db3887481c91c2716358646c) çekirdeği üzerine kuruludur (`rubric-global.yaml` G1/G2/G3 kapıları + çift geçişli kör `jev-1.14.0` + `Exposure → Adherence → Delta` prob'ları + `k = 4`, `pass^4`).
 
 ## Deney Yapısı (3 Faz · 6 Görev · 272 Ana Koşu)
 

@@ -19,7 +19,7 @@ dev = [
 ]
 
 [tool.uv.sources]
-agent-eval-core = { path = "../agent-eval-core", editable = true }
+agent-eval-core = { git = "https://github.com/criterialoop/criterialoop.git", rev = "1ed914d046371d24db3887481c91c2716358646c" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]

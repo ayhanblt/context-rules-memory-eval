@@ -5,22 +5,12 @@ requires-python = ">=3.12"
 [[package]]
 name = "agent-eval-core"
 version = "0.1.0"
-source = { editable = "../agent-eval-core" }
+source = { git = "https://github.com/criterialoop/criterialoop.git?rev=1ed914d046371d24db3887481c91c2716358646c#1ed914d046371d24db3887481c91c2716358646c" }
 dependencies = [
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "pyyaml" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "pydantic", specifier = ">=2.9.0" },
-    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.3.0" },
-    { name = "python-dotenv", specifier = ">=1.0.1" },
-    { name = "pyyaml", specifier = ">=6.0.2" },
-    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.7.0" },
-]
-provides-extras = ["dev"]
 
 [[package]]
 name = "annotated-types"
@@ -56,7 +46,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "agent-eval-core", editable = "../agent-eval-core" },
+    { name = "agent-eval-core", git = "https://github.com/criterialoop/criterialoop.git?rev=1ed914d046371d24db3887481c91c2716358646c" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.3.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.7.0" },
 ]
